@@ -58,7 +58,6 @@ export const POOLS = [
   },
   {
     id: 'golden-bear',
-    seasonal: true,
     name: 'Golden Bear Pool',
     city: 'Berkeley',
     description: 'Outdoor pool on the Clark Kerr campus at UC Berkeley. Open to the public for lap swim.',
@@ -73,7 +72,6 @@ export const POOLS = [
   },
   {
     id: 'king',
-    seasonal: true,
     name: 'King Pool',
     city: 'Berkeley',
     description: 'Outdoor city pool in South Berkeley. Seasonal lap and family swim.',
@@ -221,7 +219,6 @@ export const POOLS = [
   },
   {
     id: 'piedmont-lap',
-    seasonal: true,
     name: 'Piedmont Competition Pool',
     city: 'Piedmont',
     description: '12-lane outdoor competition pool at Piedmont Community Pool. Lap swim.',
@@ -236,7 +233,6 @@ export const POOLS = [
   },
   {
     id: 'piedmont-activity',
-    seasonal: true,
     name: 'Piedmont Activity Pool',
     city: 'Piedmont',
     description: 'Smaller outdoor activity pool at Piedmont Community Pool. Open and family swim evenings and weekend mornings.',
