@@ -43,7 +43,6 @@ export const POOLS = [
   },
   {
     id: 'albany-outdoor',
-    seasonal: true,
     name: 'Albany · Outdoor Pool',
     city: 'Albany',
     description: 'Outdoor pool at the Albany Aquatic Center. Open seasonally with lap and family swim.',
@@ -291,7 +290,6 @@ export const POOLS = [
   },
   {
     id: 'temescal',
-    seasonal: true,
     name: 'Temescal Pool',
     city: 'Oakland',
     description: 'Outdoor city pool in the Temescal neighborhood. Lap swim Mon–Fri mornings, middays, and evenings; recreational/family swim Sat–Sun 11 AM–2:30 PM.',
