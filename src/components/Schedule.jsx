@@ -420,7 +420,7 @@ export default function Schedule({ user }) {
       : ['family', 'rec', 'community', 'tot', 'open'].includes(s.type);
   });
 
-  // Pools that exist for this mode but have no sessions and no closure notice today
+  // Merge real closure notices with synthetic ones for pools that have no data today
   const activePools = new Set([
     ...sessions.filter(s => mode === 'lap'
       ? (s.type === 'lap' || s.type === 'open-water')
@@ -428,11 +428,14 @@ export default function Schedule({ user }) {
     ).map(s => s.poolId),
     ...Object.keys(closureNotices),
   ]);
-  const inactivePools = POOLS.filter(p =>
-    p.swimTypes?.includes(mode) &&
-    !activePools.has(p.id) &&
-    !hiddenSet.has(p.id)
-  );
+  const allClosureNotices = {
+    ...closureNotices,
+    ...Object.fromEntries(
+      POOLS
+        .filter(p => p.swimTypes?.includes(mode) && !activePools.has(p.id) && !hiddenSet.has(p.id))
+        .map(p => [p.id, 'No sessions today'])
+    ),
+  };
 
   const freshnessText = lastUpdated
     ? `Updated ${new Date(lastUpdated).toLocaleDateString('en-US', {month:'short', day:'numeric'})} · ${new Date(lastUpdated).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit'})}`
@@ -481,7 +484,7 @@ export default function Schedule({ user }) {
           {/* Closure / modification notices — grouped by normalized message so multiple
               pools with the same closure (e.g. "Closed" on a holiday) collapse into one banner */}
           {!loading && (() => {
-            const modeNotices = Object.entries(closureNotices).filter(([poolId]) => {
+            const modeNotices = Object.entries(allClosureNotices).filter(([poolId]) => {
               const pool = POOLS.find(p => p.id === poolId);
               return pool?.swimTypes?.includes(mode);
             });
@@ -690,21 +693,6 @@ export default function Schedule({ user }) {
               </div>
             ))}
 
-            {!loading && !fetchError && inactivePools.length > 0 && grouped.length > 0 && (
-              <div className="inactive-pools">
-                <div className="inactive-pools-label">No sessions today</div>
-                {inactivePools.map(p => (
-                  <div key={p.id} className="inactive-pool-row">
-                    <span className="inactive-pool-name">{p.name}</span>
-                    {p.websiteUrl && (
-                      <a href={p.websiteUrl} target="_blank" rel="noopener noreferrer" className="inactive-pool-link">
-                        Website ↗
-                      </a>
-                    )}
-                  </div>
-                ))}
-              </div>
-            )}
           </div>
         </>
       )}
