@@ -432,7 +432,7 @@ export default function Schedule({ user }) {
     ...closureNotices,
     ...Object.fromEntries(
       POOLS
-        .filter(p => p.swimTypes?.includes(mode) && !activePools.has(p.id) && !hiddenSet.has(p.id))
+        .filter(p => !p.seasonal && p.swimTypes?.includes(mode) && !activePools.has(p.id) && !hiddenSet.has(p.id))
         .map(p => [p.id, 'No sessions today'])
     ),
   };

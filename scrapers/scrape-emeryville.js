@@ -113,7 +113,10 @@ function buildResults(schedule, daysAhead) {
       continue;
     }
 
-    const period = schedule.periods.find(p => ds >= p.validFrom && ds <= p.validUntil);
+    // Find the period covering this date; fall back to the most recent period if the
+    // cache has expired — better to show slightly stale hours than nothing at all.
+    const sortedPeriods = [...schedule.periods].sort((a, b) => b.validUntil.localeCompare(a.validUntil));
+    const period = sortedPeriods.find(p => ds >= p.validFrom && ds <= p.validUntil) ?? sortedPeriods[0];
     if (!period) continue;
 
     // Check for a modified date override first

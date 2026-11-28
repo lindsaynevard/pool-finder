@@ -43,6 +43,7 @@ export const POOLS = [
   },
   {
     id: 'albany-outdoor',
+    seasonal: true,
     name: 'Albany · Outdoor Pool',
     city: 'Albany',
     description: 'Outdoor pool at the Albany Aquatic Center. Open seasonally with lap and family swim.',
@@ -57,6 +58,7 @@ export const POOLS = [
   },
   {
     id: 'golden-bear',
+    seasonal: true,
     name: 'Golden Bear Pool',
     city: 'Berkeley',
     description: 'Outdoor pool on the Clark Kerr campus at UC Berkeley. Open to the public for lap swim.',
@@ -71,6 +73,7 @@ export const POOLS = [
   },
   {
     id: 'king',
+    seasonal: true,
     name: 'King Pool',
     city: 'Berkeley',
     description: 'Outdoor city pool in South Berkeley. Seasonal lap and family swim.',
@@ -99,6 +102,7 @@ export const POOLS = [
   },
   {
     id: 'roberts',
+    seasonal: true,
     name: 'Roberts Pool',
     city: 'Oakland',
     description: 'Outdoor pool in Roberts Regional Recreation Area in the Oakland hills. Lap swim and recreational/family swim.',
@@ -113,6 +117,7 @@ export const POOLS = [
   },
   {
     id: 'don-castro',
+    seasonal: true,
     name: 'Don Castro Lagoon',
     city: 'Hayward',
     description: 'Chlorinated outdoor swim lagoon on the Hayward/Castro Valley border, managed by East Bay Regional Parks. Lifeguarded. Free life jackets available. Walk-ins welcome; online pre-registration available for weekends and holidays. Open weekends + holidays May–Sept; weekdays June–mid-Aug.',
@@ -128,6 +133,7 @@ export const POOLS = [
   },
   {
     id: 'cull-canyon',
+    seasonal: true,
     name: 'Cull Canyon Lagoon',
     city: 'Castro Valley',
     description: '1.5-acre chlorinated swim lagoon in Castro Valley, managed by East Bay Regional Parks. Lifeguarded. Walk-ins welcome; online pre-registration available for weekends and holidays. Open weekends + holidays May–Sept; weekdays June–mid-Aug.',
@@ -143,6 +149,7 @@ export const POOLS = [
   },
   {
     id: 'east-oakland',
+    seasonal: true,
     name: 'East Oakland Sports Center',
     city: 'Oakland',
     description: 'Indoor pool at the Larry E. Reid Sports Center in East Oakland. Family and rec swim sessions.',
@@ -171,6 +178,7 @@ export const POOLS = [
   },
   {
     id: 'el-cerrito-splash',
+    seasonal: true,
     name: 'El Cerrito Splash Park',
     city: 'El Cerrito',
     description: 'Spray features and splash pad — not a pool. No lifeguard on duty. Ages 7 & under on weekdays; all ages on weekends.',
@@ -213,6 +221,7 @@ export const POOLS = [
   },
   {
     id: 'piedmont-lap',
+    seasonal: true,
     name: 'Piedmont Competition Pool',
     city: 'Piedmont',
     description: '12-lane outdoor competition pool at Piedmont Community Pool. Lap swim.',
@@ -227,6 +236,7 @@ export const POOLS = [
   },
   {
     id: 'piedmont-activity',
+    seasonal: true,
     name: 'Piedmont Activity Pool',
     city: 'Piedmont',
     description: 'Smaller outdoor activity pool at Piedmont Community Pool. Open and family swim evenings and weekend mornings.',
@@ -241,6 +251,7 @@ export const POOLS = [
   },
   {
     id: 'defremery',
+    seasonal: true,
     name: 'DeFremery Pool',
     city: 'Oakland',
     description: 'Outdoor city pool in West Oakland at DeFremery Park. Lap swim on weekdays.',
@@ -269,6 +280,7 @@ export const POOLS = [
   },
   {
     id: 'lions',
+    seasonal: true,
     name: 'Lions Pool',
     city: 'Oakland',
     description: 'Outdoor city pool near the Embarcadero in East Oakland. Seasonal lap swim.',
@@ -283,6 +295,7 @@ export const POOLS = [
   },
   {
     id: 'temescal',
+    seasonal: true,
     name: 'Temescal Pool',
     city: 'Oakland',
     description: 'Outdoor city pool in the Temescal neighborhood. Lap swim Mon–Fri mornings, middays, and evenings; recreational/family swim Sat–Sun 11 AM–2:30 PM.',

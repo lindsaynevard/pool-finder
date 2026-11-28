@@ -4,7 +4,7 @@
     "periods": [
       {
         "validFrom": "2026-09-28",
-        "validUntil": "2026-11-28",
+        "validUntil": "2027-06-15",
         "weekly": {
           "monday": [
             {
@@ -148,6 +148,108 @@
           },
           {
             "date": "2026-11-20",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2026-12-18",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2027-01-29",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-26",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2027-03-26",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2027-04-30",
+            "sessions": [
+              {
+                "start": "10:00 AM",
+                "end": "1:30 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              },
+              {
+                "start": "7:30 PM",
+                "end": "9:00 PM",
+                "type": "lap",
+                "notes": "Modified Friday: late start to evening swim due to swim meet"
+              }
+            ]
+          },
+          {
+            "date": "2027-05-28",
             "sessions": [
               {
                 "start": "10:00 AM",
