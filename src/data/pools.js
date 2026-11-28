@@ -146,7 +146,6 @@ export const POOLS = [
   },
   {
     id: 'east-oakland',
-    seasonal: true,
     name: 'East Oakland Sports Center',
     city: 'Oakland',
     description: 'Indoor pool at the Larry E. Reid Sports Center in East Oakland. Family and rec swim sessions.',
@@ -246,7 +245,6 @@ export const POOLS = [
   },
   {
     id: 'defremery',
-    seasonal: true,
     name: 'DeFremery Pool',
     city: 'Oakland',
     description: 'Outdoor city pool in West Oakland at DeFremery Park. Lap swim on weekdays.',
@@ -275,7 +273,6 @@ export const POOLS = [
   },
   {
     id: 'lions',
-    seasonal: true,
     name: 'Lions Pool',
     city: 'Oakland',
     description: 'Outdoor city pool near the Embarcadero in East Oakland. Seasonal lap swim.',
