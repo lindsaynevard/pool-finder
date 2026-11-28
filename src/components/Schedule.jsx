@@ -420,6 +420,20 @@ export default function Schedule({ user }) {
       : ['family', 'rec', 'community', 'tot', 'open'].includes(s.type);
   });
 
+  // Pools that exist for this mode but have no sessions and no closure notice today
+  const activePools = new Set([
+    ...sessions.filter(s => mode === 'lap'
+      ? (s.type === 'lap' || s.type === 'open-water')
+      : ['family','rec','community','tot','open'].includes(s.type)
+    ).map(s => s.poolId),
+    ...Object.keys(closureNotices),
+  ]);
+  const inactivePools = POOLS.filter(p =>
+    p.swimTypes?.includes(mode) &&
+    !activePools.has(p.id) &&
+    !hiddenSet.has(p.id)
+  );
+
   const freshnessText = lastUpdated
     ? `Updated ${new Date(lastUpdated).toLocaleDateString('en-US', {month:'short', day:'numeric'})} · ${new Date(lastUpdated).toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit'})}`
     : null;
@@ -675,6 +689,22 @@ export default function Schedule({ user }) {
                 })}
               </div>
             ))}
+
+            {!loading && !fetchError && inactivePools.length > 0 && grouped.length > 0 && (
+              <div className="inactive-pools">
+                <div className="inactive-pools-label">No sessions today</div>
+                {inactivePools.map(p => (
+                  <div key={p.id} className="inactive-pool-row">
+                    <span className="inactive-pool-name">{p.name}</span>
+                    {p.websiteUrl && (
+                      <a href={p.websiteUrl} target="_blank" rel="noopener noreferrer" className="inactive-pool-link">
+                        Website ↗
+                      </a>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </>
       )}
