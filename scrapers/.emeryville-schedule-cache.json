@@ -1,10 +1,10 @@
 {
-  "pageHash": "7b62b6ed11fa03794dbebee377c1757f073ed49b54bf871bfd2e7d1b01126868",
+  "pageHash": "6f953b37586fe70a7da0a713872a4b39ab7aeb672574115c2c26f495ed1d524b",
   "schedule": {
     "periods": [
       {
-        "validFrom": "2026-09-28",
-        "validUntil": "2027-06-15",
+        "validFrom": "2026-11-29",
+        "validUntil": "2027-02-27",
         "weekly": {
           "monday": [
             {
@@ -94,75 +94,12 @@
           ]
         },
         "closedDates": [
-          "2026-10-03",
-          "2026-10-12",
-          "2026-11-11",
-          "2026-11-26",
-          "2026-11-27"
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-31",
+          "2027-01-01"
         ],
         "modifiedDates": [
-          {
-            "date": "2026-09-25",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
-          {
-            "date": "2026-10-17",
-            "sessions": [
-              {
-                "start": "4:00 PM",
-                "end": "8:00 PM",
-                "type": "lap",
-                "notes": "Late start due to Pool of Pumpkins event"
-              }
-            ]
-          },
-          {
-            "date": "2026-10-30",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
-          {
-            "date": "2026-11-20",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
           {
             "date": "2026-12-18",
             "sessions": [
@@ -170,13 +107,13 @@
                 "start": "10:00 AM",
                 "end": "1:30 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": null
               },
               {
                 "start": "7:30 PM",
                 "end": "9:00 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": "Late start due to swim meet"
               }
             ]
           },
@@ -187,13 +124,13 @@
                 "start": "10:00 AM",
                 "end": "1:30 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": null
               },
               {
                 "start": "7:30 PM",
                 "end": "9:00 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": "Late start due to swim meet"
               }
             ]
           },
@@ -204,64 +141,13 @@
                 "start": "10:00 AM",
                 "end": "1:30 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": null
               },
               {
                 "start": "7:30 PM",
                 "end": "9:00 PM",
                 "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-26",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
-          {
-            "date": "2027-04-30",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              }
-            ]
-          },
-          {
-            "date": "2027-05-28",
-            "sessions": [
-              {
-                "start": "10:00 AM",
-                "end": "1:30 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
-              },
-              {
-                "start": "7:30 PM",
-                "end": "9:00 PM",
-                "type": "lap",
-                "notes": "Modified Friday: late start to evening swim due to swim meet"
+                "notes": "Late start due to swim meet"
               }
             ]
           }
