@@ -25,12 +25,23 @@ async function fetchDailyRainfall() {
     `&past_days=7&forecast_days=3` +
     `&precipitation_unit=inch`;
 
-  const resp = await fetch(url);
-  if (!resp.ok) throw new Error(`Open-Meteo API HTTP ${resp.status}`);
-  const data = await resp.json();
-
-  const { time, precipitation_sum } = data.daily;
-  return time.map((t, i) => ({ date: t, inches: precipitation_sum[i] ?? 0 }));
+  let lastErr;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const resp = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      if (!resp.ok) throw new Error(`Open-Meteo API HTTP ${resp.status}`);
+      const data = await resp.json();
+      const { time, precipitation_sum } = data.daily;
+      return time.map((t, i) => ({ date: t, inches: precipitation_sum[i] ?? 0 }));
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 3) {
+        console.warn(`  Open-Meteo fetch attempt ${attempt} failed (${err.message}). Retrying...`);
+        await new Promise(r => setTimeout(r, 3000 * attempt));
+      }
+    }
+  }
+  throw lastErr;
 }
 
 function calculateAdvisory(daily) {
