@@ -73,9 +73,12 @@ const PARSE_PROMPT = `You are parsing an Albany Aquatic Center pool schedule fro
 Return ONLY valid JSON — no explanation, no markdown, just the JSON object.
 
 Rules for interpreting the schedule:
+- The schedule is a 7-column table: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+  Extract sessions for ALL 7 days. Do not skip Saturday or Sunday.
 - OUTDOOR POOL "Lap Swim" section: every time block listed = lap swim (pool: "albany-outdoor", type: "lap"). Lane numbers in parentheses go in "notes".
 - OUTDOOR POOL "Rec Swim/Diving Board" section: simultaneous with afternoon lap swim in different lanes (type: "rec", pool: "albany-outdoor"). Notes = lane range.
 - INDOOR POOL "Lap Swim" section: type "lap", pool "albany-indoor". Lane notes if specified (e.g. "Lanes 1, 6").
+  Indoor lap swim appears on Saturday AND Sunday as well as weekdays — check all columns.
 - INDOOR POOL "Water Walk / Tot Swim" section: type "tot", pool "albany-indoor". Covers both ww and ww/ts blocks.
 - INDOOR POOL "Family/Rec Swim" section: type "rec", pool "albany-indoor".
 - Strikethrough times in the PDF (indicated by context, often noted separately) = skip them.
