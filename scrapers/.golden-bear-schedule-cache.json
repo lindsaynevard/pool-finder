@@ -1,37 +1,7 @@
 {
-  "pageHash": "127dae7aecfeeec8409e8437dc1d4a267f5445e5dd45f7d69483c2a4bdd769d6",
+  "pageHash": "f6ea3a2015231b98be8c27b996c4ef24428bb1e838188cb42189170f54af2dfc",
   "schedule": {
     "entries": [
-      {
-        "date": "2026-12-08",
-        "poolName": "Spieker Pool",
-        "start": "4:00 PM",
-        "end": "8:00 PM"
-      },
-      {
-        "date": "2026-12-09",
-        "poolName": "Golden Bear Pool",
-        "start": "7:00 AM",
-        "end": "9:00 AM"
-      },
-      {
-        "date": "2026-12-09",
-        "poolName": "Spieker Pool",
-        "start": "11:30 AM",
-        "end": "1:15 PM"
-      },
-      {
-        "date": "2026-12-09",
-        "poolName": "Golden Bear Pool",
-        "start": "12:00 PM",
-        "end": "3:00 PM"
-      },
-      {
-        "date": "2026-12-09",
-        "poolName": "Spieker Pool",
-        "start": "4:00 PM",
-        "end": "8:00 PM"
-      },
       {
         "date": "2026-12-10",
         "poolName": "Golden Bear Pool",
@@ -89,14 +59,8 @@
       {
         "date": "2026-12-12",
         "poolName": "Spieker Pool",
-        "start": "12:30 PM",
+        "start": "3:00 PM",
         "end": "5:30 PM"
-      },
-      {
-        "date": "2026-12-13",
-        "poolName": "Spieker Pool",
-        "start": "10:00 AM",
-        "end": "2:00 PM"
       },
       {
         "date": "2026-12-13",
@@ -172,6 +136,30 @@
       },
       {
         "date": "2026-12-16",
+        "poolName": "Spieker Pool",
+        "start": "4:00 PM",
+        "end": "8:00 PM"
+      },
+      {
+        "date": "2026-12-17",
+        "poolName": "Golden Bear Pool",
+        "start": "7:00 AM",
+        "end": "9:00 AM"
+      },
+      {
+        "date": "2026-12-17",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:15 PM"
+      },
+      {
+        "date": "2026-12-17",
+        "poolName": "Golden Bear Pool",
+        "start": "12:00 PM",
+        "end": "3:00 PM"
+      },
+      {
+        "date": "2026-12-17",
         "poolName": "Spieker Pool",
         "start": "4:00 PM",
         "end": "8:00 PM"
