@@ -1,31 +1,7 @@
 {
-  "pageHash": "749e265bbd4156dc64ded0a28913aaf259f0b43c0661454be7fa6ac3632731b2",
+  "pageHash": "df7f56cc0e144cad4d3686003410435f9fbd4ba53b3ba6d9017b983f67b769aa",
   "schedule": {
     "entries": [
-      {
-        "date": "2026-12-11",
-        "poolName": "Golden Bear Pool",
-        "start": "7:00 AM",
-        "end": "9:00 AM"
-      },
-      {
-        "date": "2026-12-11",
-        "poolName": "Spieker Pool",
-        "start": "11:30 AM",
-        "end": "1:15 PM"
-      },
-      {
-        "date": "2026-12-11",
-        "poolName": "Golden Bear Pool",
-        "start": "12:00 PM",
-        "end": "3:00 PM"
-      },
-      {
-        "date": "2026-12-11",
-        "poolName": "Spieker Pool",
-        "start": "4:00 PM",
-        "end": "8:00 PM"
-      },
       {
         "date": "2026-12-12",
         "poolName": "Golden Bear Pool",
@@ -163,6 +139,18 @@
         "poolName": "Spieker Pool",
         "start": "4:00 PM",
         "end": "8:00 PM"
+      },
+      {
+        "date": "2026-12-19",
+        "poolName": "Golden Bear Pool",
+        "start": "12:00 PM",
+        "end": "4:00 PM"
+      },
+      {
+        "date": "2026-12-19",
+        "poolName": "Spieker Pool",
+        "start": "12:30 PM",
+        "end": "5:30 PM"
       }
     ]
   }
