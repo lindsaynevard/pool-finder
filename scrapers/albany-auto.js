@@ -85,7 +85,8 @@ Rules for interpreting the schedule:
 - Asterisk (*) times = include as normal sessions.
 - Time format: "6:00 AM", "10:00 AM", "1:00 PM", "4:45 PM" (always include AM/PM, no leading zero on hour).
 - "validFrom" and "validUntil": extract from the header line (e.g. "Aug 10-16"). Use the CURRENT YEAR provided below unless a different year is explicitly written in the PDF.
-- "closedDates": parse from the "Closed:" line. Format as "YYYY-MM-DD". Use the CURRENT YEAR unless a different year is explicitly written.
+  IMPORTANT: If the schedule spans a year boundary (e.g. "December 19 - January 3"), the validUntil month is EARLIER than the validFrom month, so validUntil must use the NEXT year. Example: header says "December 19 - January 3" and current year is 2026 → validFrom: "2026-12-19", validUntil: "2027-01-03".
+- "closedDates": parse from the "Closed:" line. Format as "YYYY-MM-DD". Use the CURRENT YEAR unless a different year is explicitly written. Apply the same year-boundary rule: if a closed date month is earlier than validFrom's month, it falls in the next year.
 
 Return this exact JSON shape:
 {
