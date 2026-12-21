@@ -1,6 +1,37 @@
 {
-  "pageHash": "b763b90bd7e468cf67fb042ed8cd2888b18a966f27205d4709faef353dce6ba9",
+  "pageHash": "d2b74087aa8a94e00a5834c1a33a33d280882e30c9f607046014c3060a4ea2a0",
   "schedule": {
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-22",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      },
+      {
+        "date": "2026-12-23",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      },
+      {
+        "date": "2026-12-27",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      },
+      {
+        "date": "2026-12-28",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      },
+      {
+        "date": "2026-12-29",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      }
+    ]
   }
 }
