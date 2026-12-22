@@ -172,7 +172,7 @@ async function main() {
 
   console.log('\n→ Writing pool metadata...');
   await writePoolMeta(berkeley,          'scrape-berkeley.js');
-  await writePoolMeta(goldenBear,        'scrape-golden-bear.js');
+  await writePoolMeta(goldenBear,        'scrape-golden-bear.js',          ['golden-bear']);
   await writePoolMeta(emeryville,        'scrape-emeryville.js');
   await writePoolMeta(albany,            'albany-auto.js');
   await writePoolMeta(roberts,           'scrape-roberts.js',          ['roberts']);
