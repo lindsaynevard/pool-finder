@@ -153,7 +153,9 @@ async function main() {
   // Warn if year-round indoor pools return 0 — usually means hardcoded schedule blocks expired.
   // Seasonal outdoor pools (East Oakland, DeFremery, Lions, Temescal, Roberts) are excluded
   // because they legitimately return 0 when closed for the season.
-  const yearRoundPools = { 'West Campus + King': berkeley, 'Emeryville': emeryville, 'Albany': albany, 'El Cerrito Pool': elCerritoPool, 'Richmond': richmond, 'Richmond Swim Center': richmondSwimCenter, 'Mills': mills };
+  // El Cerrito Pool is excluded because it uses dynamic PDF scraping — brief gaps between
+  // PDF publications are normal and not a scraper failure.
+  const yearRoundPools = { 'West Campus + King': berkeley, 'Emeryville': emeryville, 'Albany': albany, 'Richmond': richmond, 'Richmond Swim Center': richmondSwimCenter, 'Mills': mills };
   const empty = Object.entries(yearRoundPools).filter(([, r]) => Object.keys(r).length === 0).map(([name]) => name);
   if (empty.length > 0) {
     console.error(`\n⚠️  YEAR-ROUND SCRAPERS RETURNED 0 RESULTS — schedule blocks may have expired:`);
