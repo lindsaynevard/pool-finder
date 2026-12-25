@@ -1,5 +1,5 @@
 {
-  "pageHash": "1d63a53271371a4a7451859e328d7774bc2e8d1e6a643debae8d7b0e31d36dcc",
+  "pageHash": "34369349f34807a4e7ed6f49d27338e58c348a9b354ba8efa0872a80bd454afd",
   "schedule": {
     "entries": [
       {
@@ -22,6 +22,12 @@
       },
       {
         "date": "2026-12-30",
+        "poolName": "Spieker Pool",
+        "start": "11:00 AM",
+        "end": "1:00 PM"
+      },
+      {
+        "date": "2027-01-02",
         "poolName": "Spieker Pool",
         "start": "11:00 AM",
         "end": "1:00 PM"
