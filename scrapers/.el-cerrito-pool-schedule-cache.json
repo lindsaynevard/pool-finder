@@ -3605,6 +3605,100 @@
         ]
       },
       "pdfHash": "8c2835a4523c015cda3feaace3eb85b29e52b17347d02a81e65146b803973a39"
+    },
+    "https://www.elcerrito.gov/DocumentCenter/View/24318/Swim-Center-Schedule-December-28-2026-through-January-3-2027": {
+      "validFrom": "2026-12-28",
+      "validUntil": "2027-01-03",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "weekly": {
+        "monday": [
+          {
+            "start": "6:00 AM",
+            "end": "7:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          },
+          {
+            "start": "7:00 AM",
+            "end": "8:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+ · Min. 2 lanes, shared pool"
+          },
+          {
+            "start": "8:00 AM",
+            "end": "8:30 PM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          }
+        ],
+        "tuesday": [
+          {
+            "start": "6:00 AM",
+            "end": "7:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          },
+          {
+            "start": "7:00 AM",
+            "end": "8:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+ · Min. 2 lanes, shared pool"
+          },
+          {
+            "start": "8:00 AM",
+            "end": "8:30 PM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          }
+        ],
+        "wednesday": [
+          {
+            "start": "6:00 AM",
+            "end": "7:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          },
+          {
+            "start": "7:00 AM",
+            "end": "8:00 AM",
+            "type": "lap",
+            "notes": "Ages 14+ · Min. 2 lanes, shared pool"
+          },
+          {
+            "start": "8:00 AM",
+            "end": "8:30 PM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          }
+        ],
+        "thursday": [
+          {
+            "start": "7:00 AM",
+            "end": "8:25 AM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          },
+          {
+            "start": "8:30 AM",
+            "end": "7:00 PM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          }
+        ],
+        "friday": [
+          {
+            "start": "7:00 AM",
+            "end": "6:00 PM",
+            "type": "lap",
+            "notes": "Ages 14+"
+          }
+        ],
+        "saturday": [],
+        "sunday": []
+      },
+      "pdfHash": "1075d64d556aac7b967e789157dd3c985f5708eee0a11283098a550b08d83e95"
     }
   }
 }
