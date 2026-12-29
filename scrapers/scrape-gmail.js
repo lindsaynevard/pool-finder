@@ -109,9 +109,10 @@ function noticeForDate(line, d) {
   const m = numRe.exec(line);
 
   if (m) {
-    // Require a closure keyword within 20 chars of the date.
-    const nearby = line.slice(m.index, m.index + 20).toLowerCase();
-    if (!CLOSURE_KEYWORDS.some(kw => nearby.includes(kw.toLowerCase()))) return null;
+    // Require a closure keyword within 20 chars before OR after the date.
+    const before = line.slice(Math.max(0, m.index - 20), m.index).toLowerCase();
+    const after = line.slice(m.index, m.index + 20).toLowerCase();
+    if (!CLOSURE_KEYWORDS.some(kw => (before + after).includes(kw.toLowerCase()))) return null;
 
     // Slice to the next "M/D" occurrence so we don't bleed into other entries
     const nextRe = /\b\d{1,2}\/\d{1,2}\b/g;
@@ -126,13 +127,21 @@ function noticeForDate(line, d) {
   const wm = wordRe.exec(line);
 
   if (wm) {
-    // Require a closure keyword within 30 chars of the word date
-    const nearby = line.slice(wm.index, wm.index + 30).toLowerCase();
-    if (!CLOSURE_KEYWORDS.some(kw => nearby.includes(kw.toLowerCase()))) return null;
+    // Require a closure keyword within 30 chars before OR after the word date.
+    // "will be closed from December 24" has the keyword before the date.
+    const before = line.slice(Math.max(0, wm.index - 30), wm.index).toLowerCase();
+    const after = line.slice(wm.index, wm.index + 30).toLowerCase();
+    if (!CLOSURE_KEYWORDS.some(kw => (before + after).includes(kw.toLowerCase()))) return null;
     return line.slice(wm.index, Math.min(line.length, wm.index + 100)).trim().slice(0, 100) || null;
   }
 
-  // Date not found in this line — skip rather than guessing
+  // Date not found explicitly in this line — but extractDates may have included it
+  // from a range (e.g. "closed from December 24 through January 1" implies Dec 29).
+  // If the line has a closure keyword, return the whole line as the notice.
+  if (CLOSURE_KEYWORDS.some(kw => line.toLowerCase().includes(kw.toLowerCase()))) {
+    return line.trim().slice(0, 100) || null;
+  }
+
   return null;
 }
 
@@ -184,6 +193,40 @@ function extractDates(body) {
     const tomorrow = new Date(now);
     tomorrow.setDate(now.getDate() + 1);
     found.push(tomorrow);
+  }
+
+  // Expand date ranges: "December 24 through January 1", "12/24 – 1/1", "Dec 24-Jan 1"
+  // Look for two consecutive dates joined by through/to/–/—/-
+  const rangeRe = /\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*\d{4})?\s+(?:through|thru|to|–|—|-)\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*\d{4})?/gi;
+  let rm;
+  while ((rm = rangeRe.exec(body)) !== null) {
+    const rangeText = rm[0];
+    // Split on the connector to get the two date strings
+    const connectorRe = /\s+(?:through|thru|to|–|—|-)\s+/i;
+    const parts = rangeText.split(connectorRe);
+    if (parts.length !== 2) continue;
+
+    const parseWordDate = (s) => {
+      const dm = /\b(january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?\b/i.exec(s.trim());
+      if (!dm) return null;
+      const mo = MONTH_MAP[dm[1].toLowerCase()];
+      const dy = parseInt(dm[2]);
+      const yr = dm[3] ? parseInt(dm[3]) : year;
+      return (mo !== undefined && dy >= 1 && dy <= 31) ? new Date(yr, mo, dy) : null;
+    };
+
+    const start = parseWordDate(parts[0]);
+    let end = parseWordDate(parts[1]);
+    if (!start || !end) continue;
+
+    // Handle year wrap: "December 24 through January 1" — if end month < start month, end is next year
+    if (end.getMonth() < start.getMonth()) end = new Date(end.getFullYear() + 1, end.getMonth(), end.getDate());
+
+    // Fill in every date between start and end (inclusive), capped at 60 days to avoid runaway
+    const cur = new Date(start);
+    for (let i = 0; i <= 60 && cur <= end; i++, cur.setDate(cur.getDate() + 1)) {
+      found.push(new Date(cur));
+    }
   }
 
   // Only keep dates within the 14-day schedule window
