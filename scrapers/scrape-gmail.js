@@ -229,6 +229,32 @@ function extractDates(body) {
     }
   }
 
+  // Expand numeric date ranges: "12/24 – 1/1", "12/24-1/1", "12/24 through 1/1"
+  const numericRangeRe = /\b(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\s*(?:through|thru|to|–|—|-)\s*(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\b/g;
+  while ((rm = numericRangeRe.exec(body)) !== null) {
+    const m1 = parseInt(rm[1]) - 1, d1 = parseInt(rm[2]);
+    let y1 = rm[3] ? parseInt(rm[3]) : year;
+    if (y1 < 100) y1 += 2000;
+    const m2 = parseInt(rm[4]) - 1, d2 = parseInt(rm[5]);
+    let y2 = rm[6] ? parseInt(rm[6]) : year;
+    if (y2 < 100) y2 += 2000;
+
+    if (m1 < 0 || m1 > 11 || d1 < 1 || d1 > 31) continue;
+    if (m2 < 0 || m2 > 11 || d2 < 1 || d2 > 31) continue;
+
+    const start = new Date(y1, m1, d1);
+    let end = new Date(y2, m2, d2);
+    // Handle year wrap: if end month < start month and no explicit year, end is next year
+    if (!rm[6] && end.getMonth() < start.getMonth()) {
+      end = new Date(y2 + 1, m2, d2);
+    }
+
+    const cur = new Date(start);
+    for (let i = 0; i <= 60 && cur <= end; i++, cur.setDate(cur.getDate() + 1)) {
+      found.push(new Date(cur));
+    }
+  }
+
   // Only keep dates within the 14-day schedule window
   const inWindow = found.filter(d => d >= now && d <= windowEnd);
 
