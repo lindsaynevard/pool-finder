@@ -2406,15 +2406,15 @@
       "pdfHash": "e51050c87efe8ca4f70722e9997a9c276c3c893ec0a1f8429719fdd7715277ba"
     },
     "comp-mxmddqsj": {
-      "validFrom": "2027-12-21",
-      "validUntil": "2028-01-02",
+      "validFrom": "2026-12-21",
+      "validUntil": "2027-01-02",
       "closedDates": [
-        "2027-12-23",
-        "2027-12-24",
-        "2027-12-25",
-        "2027-12-30",
-        "2027-12-31",
-        "2028-01-01"
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
       ],
       "weekly": {
         "monday": [
@@ -2578,14 +2578,14 @@
         "wednesday": [
           {
             "start": "9:00 AM",
-            "end": "11:00 AM",
+            "end": "1:00 PM",
             "type": "lap",
             "pool": "albany-indoor",
             "notes": "Normally lanes 4-6"
           },
           {
-            "start": "11:00 AM",
-            "end": "12:45 PM",
+            "start": "4:30 PM",
+            "end": "7:30 PM",
             "type": "lap",
             "pool": "albany-indoor",
             "notes": "Normally lanes 4-6"
@@ -2608,6 +2608,45 @@
         "thursday": [
           {
             "start": "9:00 AM",
+            "end": "1:00 PM",
+            "type": "lap",
+            "pool": "albany-indoor",
+            "notes": "Normally lanes 4-6"
+          },
+          {
+            "start": "4:30 PM",
+            "end": "7:30 PM",
+            "type": "lap",
+            "pool": "albany-indoor",
+            "notes": "Normally lanes 4-6"
+          },
+          {
+            "start": "9:00 AM",
+            "end": "11:00 AM",
+            "type": "tot",
+            "pool": "albany-indoor",
+            "notes": "Water Walk, lanes 1-3, 6"
+          },
+          {
+            "start": "11:00 AM",
+            "end": "12:45 PM",
+            "type": "tot",
+            "pool": "albany-indoor",
+            "notes": "Tot Swim, lanes 1-3"
+          }
+        ],
+        "friday": [
+          {
+            "start": "9:00 AM",
+            "end": "12:45 PM",
+            "type": "lap",
+            "pool": "albany-indoor",
+            "notes": "Normally lanes 4-6"
+          }
+        ],
+        "saturday": [
+          {
+            "start": "9:00 AM",
             "end": "11:00 AM",
             "type": "lap",
             "pool": "albany-outdoor",
@@ -2621,42 +2660,14 @@
             "notes": "Lanes 1-9"
           },
           {
-            "start": "1:30 PM",
-            "end": "4:00 PM",
-            "type": "lap",
-            "pool": "albany-outdoor",
-            "notes": "Lanes 1, 2, 7-9"
-          },
-          {
             "start": "9:00 AM",
-            "end": "11:55 AM",
+            "end": "12:45 PM",
             "type": "lap",
             "pool": "albany-indoor",
             "notes": "Normally lanes 4-6"
-          },
-          {
-            "start": "9:00 AM",
-            "end": "10:15 AM",
-            "type": "tot",
-            "pool": "albany-indoor",
-            "notes": "Water Walk / Tot Swim, lanes 1-3, 6"
-          },
-          {
-            "start": "11:00 AM",
-            "end": "11:55 AM",
-            "type": "tot",
-            "pool": "albany-indoor",
-            "notes": "Tot Swim, lanes 1-3"
-          },
-          {
-            "start": "1:30 PM",
-            "end": "4:00 PM",
-            "type": "rec",
-            "pool": "albany-indoor",
-            "notes": null
           }
         ],
-        "friday": [
+        "sunday": [
           {
             "start": "9:00 AM",
             "end": "11:00 AM",
@@ -2671,27 +2682,9 @@
             "pool": "albany-outdoor",
             "notes": "Lanes 1, 2, 7-9"
           }
-        ],
-        "saturday": [
-          {
-            "start": "9:00 AM",
-            "end": "12:45 PM",
-            "type": "lap",
-            "pool": "albany-indoor",
-            "notes": "Normally lanes 4-6"
-          }
-        ],
-        "sunday": [
-          {
-            "start": "9:00 AM",
-            "end": "11:55 AM",
-            "type": "lap",
-            "pool": "albany-indoor",
-            "notes": "Normally lanes 4-6"
-          }
         ]
       },
-      "pdfHash": "4d7fdd018a6a4573eb53f020759671b331ab5cccd60e0720cbb10567e935916b"
+      "pdfHash": null
     },
     "comp-mxs816jo": {
       "validFrom": "2026-12-19",

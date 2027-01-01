@@ -579,7 +579,7 @@ export default function Schedule({ user }) {
           {/* Day selector */}
           <div className="day-selector">
             <button className="day-arrow" onClick={() => { const next = Math.max(0, dayOffset-1); setDayOffset(next); track('day_navigated', { direction: 'back', day_offset: next }); }} disabled={dayOffset===0}>‹</button>
-            <label className="day-label-wrap" onClick={() => { try { dateInputRef.current?.showPicker(); } catch {} }}>
+            <label className="day-label-wrap">
               <span className="day-label">{getDateLabel(dayOffset)}</span>
               <span className="date-chevron">▾</span>
               <input

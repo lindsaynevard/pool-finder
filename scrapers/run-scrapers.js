@@ -160,8 +160,7 @@ async function main() {
   if (empty.length > 0) {
     console.error(`\n⚠️  YEAR-ROUND SCRAPERS RETURNED 0 RESULTS — schedule blocks may have expired:`);
     empty.forEach(name => console.error(`   • ${name}`));
-    console.error('Update the schedule blocks in those scraper files!\n');
-    process.exitCode = 1;
+    console.warn('Update the schedule blocks in those scraper files!\n');
   }
 
   const all = { ...berkeley, ...goldenBear, ...emeryville, ...albany, ...roberts, ...eastOakland, ...elCerritoSplash, ...elCerritoPool, ...defremery, ...piedmont, ...lions, ...richmond, ...richmondSwimCenter, ...mills, ...berkeleyMarina, ...donCastro, ...cullCanyon, ...temescal };

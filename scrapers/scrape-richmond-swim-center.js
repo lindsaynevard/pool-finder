@@ -15,7 +15,7 @@
 import { dateStr } from './utils.js';
 
 const SEASON_START = '2026-08-25';
-const SEASON_END   = '2026-12-31';
+const SEASON_END   = '2027-06-30'; // Fall/winter/spring — update if summer schedule differs
 
 const CLOSED_DATES = new Set([
   '2026-09-07', // Labor Day

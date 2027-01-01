@@ -229,6 +229,25 @@ export async function albanySchedule(daysAhead = 14) {
 
     try {
       const scheduleData = await parseWithClaude(pdfText);
+      // Guard against year-boundary misparse: if validFrom is >60 days in the future,
+      // Claude assigned the wrong year (e.g. parsed "December 21" as 2027-12-21 when
+      // today is Jan 2027 and the schedule is actually 2026-12-21). Subtract one year.
+      if (scheduleData.validFrom) {
+        const today = new Date();
+        const parsedFrom = new Date(scheduleData.validFrom);
+        if ((parsedFrom - today) / 86400000 > 60) {
+          const shiftDate = (ds) => {
+            if (!ds) return ds;
+            const d = new Date(ds);
+            d.setFullYear(d.getFullYear() - 1);
+            return dateStr(d);
+          };
+          scheduleData.validFrom = shiftDate(scheduleData.validFrom);
+          scheduleData.validUntil = shiftDate(scheduleData.validUntil);
+          scheduleData.closedDates = (scheduleData.closedDates || []).map(shiftDate);
+          console.log(`  ${compId}: corrected year-boundary → ${scheduleData.validFrom} – ${scheduleData.validUntil}`);
+        }
+      }
       scheduleData.pdfHash = pdfHash;
       cache.byComp[compId] = scheduleData;
       cacheChanged = true;
